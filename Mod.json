@@ -1,0 +1,60 @@
+{
+	"geode": "4.0.1",
+	"gd": "2.2074",
+	"version": "v1.0.0",
+	"id": "yourname.death-jumpscare",
+	"name": "Death Jumpscare",
+	"developer": "user-cyberme",
+	"description": "Shows a jumpscare image and plays a sound when you die.",
+	"settings": {
+		"jumpscare-image": {
+			"type": "file",
+			"name": "Jumpscare Image",
+			"description": "Custom image. Leave empty to use jumpscare.png from the mod's config folder, or the bundled one.",
+			"default": "",
+			"control": {
+				"dialog": "open",
+				"filters": [
+					{ "files": ["*.png", "*.jpg", "*.jpeg"], "description": "Images" }
+				]
+			}
+		},
+		"jumpscare-sound": {
+			"type": "file",
+			"name": "Jumpscare Sound",
+			"description": "Custom sound. Leave empty to use jumpscare.mp3 from the mod's config folder, or the bundled one.",
+			"default": "",
+			"control": {
+				"dialog": "open",
+				"filters": [
+					{ "files": ["*.mp3", "*.ogg", "*.wav"], "description": "Audio" }
+				]
+			}
+		},
+		"duration": {
+			"type": "float",
+			"name": "Duration (seconds)",
+			"default": 1.0,
+			"min": 0.2,
+			"max": 5.0,
+			"control": { "slider": true }
+		},
+		"volume": {
+			"type": "float",
+			"name": "Volume",
+			"default": 1.0,
+			"min": 0.0,
+			"max": 3.0,
+			"control": { "slider": true }
+		},
+		"chance": {
+			"type": "int",
+			"name": "Chance (%)",
+			"description": "How often the jumpscare triggers on death.",
+			"default": 100,
+			"min": 1,
+			"max": 100,
+			"control": { "slider": true }
+		}
+	}
+}
